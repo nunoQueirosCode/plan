@@ -1,0 +1,10 @@
+{
+  "name": "Plano Alimentar Definitivo — Nuno",
+  "short_name": "Plano Fit",
+  "description": "Plano diário de défice calórico, receitas de batch cooking, calculadora de marmitas e lista de compras.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "lang": "pt-PT"
+}
